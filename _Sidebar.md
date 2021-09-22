@@ -5,7 +5,7 @@
      + [Halley's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Halley's-Method)
      + [Laguerre's Mathod](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Laguerre's-Method)
    + [Horner's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Horner's-Method)
-     + [Polynomial Deflation](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialDeflation)
+     + [Polynomial Deflation](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Polynomial-Deflation)
    + [Cauchy's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Cauchy's-Method)
 # [Code](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Code)
  + [Polynomial Class](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Polynomial)
