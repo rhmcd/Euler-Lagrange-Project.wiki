@@ -3,7 +3,7 @@
  + [Polynomial Root Finding](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots)
    + [Newton's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/NewtonsMethod)
      + [Halley's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/HalleysMethod)
-     + [Laguerre's Mathod](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/LagueresMethod)
+     + [Laguerre's Mathod](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/LaguerresMethod)
    + [Horner's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/HornersMethod)
      + [Polynomial Deflation](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialDeflation)
    + [Cauchy's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/CauchysMethod)
