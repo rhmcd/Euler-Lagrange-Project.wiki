@@ -6,7 +6,7 @@
      + [Laguerre's Mathod](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Laguerre's-Method)
    + [Horner's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Horner's-Method)
      + [Polynomial Deflation](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialDeflation)
-   + [Cauchy's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Cauchy's-sMethod)
+   + [Cauchy's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Cauchy's-Method)
 # [Code](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Code)
  + [Polynomial Class](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Polynomial)
    + [Evaluate](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Evaluate)
