@@ -1,6 +1,6 @@
 # [Home](https://github.com/rhmcd/Euler-Lagrange-Project/wiki)
 # [Derivations](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Derivations)
- + [Polynomial Root Finding](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Derivations/PolynomialRoots)
+ + [Polynomial Root Finding](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots)
    + [Newton's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Derivations/PolynomialRoots/NewtonsMethod)
      + [Halley's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Derivations/PolynomialRoots/NewtonsMethod/HalleysMethod)
      + [Laguerre's Mathod](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/Derivations/PolynomialRoots/NewtonsMethod/LagueresMethod)
