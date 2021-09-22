@@ -1,3 +1,10 @@
-1. [Home] (https://github.com/rhmcd/Euler-Lagrange-Project/wiki)
-2. [Derivations]
-3. [Code]
+# [Home](https://github.com/rhmcd/Euler-Lagrange-Project/wiki)
+# [Derivations](https://github.com/rhmcd/Euler-Lagrange-Project/wiki)
+ + [Polynomial Root Finding](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots)
+   + [Newton's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots/NewtonsMethod)
+     + [Halley's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots/NewtonsMethod/HalleysMethod)
+     + [Laguerre's Mathod](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots/NewtonsMethod/LagueresMethod)
+   + [Horner's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots/HornersMethod)
+     + [Polynomial Deflation](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots/HornersMethod/PolynomialDeflation)
+   + [Cauchy's Method](https://github.com/rhmcd/Euler-Lagrange-Project/wiki/PolynomialRoots/CauchysMethod)
+# [Code]
